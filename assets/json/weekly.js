@@ -1,8 +1,8 @@
 window.WAKATIME_WEEKLY = {
-  "updated_at": "2026-12-25T05:49:18.959Z",
+  "updated_at": "2026-12-26T05:42:14.224Z",
   "stats": {
-    "total_hours": 18.21,
-    "daily_avg": 2.6,
+    "total_hours": 24.46,
+    "daily_avg": 3.49,
     "trend": "rising",
     "max_day": {
       "date": "2026-12-22",
@@ -11,11 +11,6 @@ window.WAKATIME_WEEKLY = {
     }
   },
   "days": [
-    {
-      "date": "2026-12-19",
-      "hours": 0.7,
-      "text": "41 mins"
-    },
     {
       "date": "2026-12-20",
       "hours": 0,
@@ -38,11 +33,16 @@ window.WAKATIME_WEEKLY = {
     },
     {
       "date": "2026-12-24",
-      "hours": 1.6,
-      "text": "1 hr 36 mins"
+      "hours": 3.17,
+      "text": "3 hrs 10 mins"
     },
     {
       "date": "2026-12-25",
+      "hours": 5.38,
+      "text": "5 hrs 22 mins"
+    },
+    {
+      "date": "2026-12-26",
       "hours": 0,
       "text": "0 secs"
     }
