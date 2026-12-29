@@ -1,21 +1,16 @@
 window.WAKATIME_WEEKLY = {
-  "updated_at": "2026-12-28T06:06:43.936Z",
+  "updated_at": "2026-12-29T06:57:26.241Z",
   "stats": {
-    "total_hours": 19.82,
-    "daily_avg": 2.83,
-    "trend": "falling",
+    "total_hours": 35.24,
+    "daily_avg": 5.03,
+    "trend": "rising",
     "max_day": {
-      "date": "2026-12-22",
-      "hours": 5.73,
-      "text": "5 hrs 43 mins"
+      "date": "2026-12-29",
+      "hours": 11.26,
+      "text": "11 hrs 15 mins"
     }
   },
   "days": [
-    {
-      "date": "2026-12-22",
-      "hours": 5.73,
-      "text": "5 hrs 43 mins"
-    },
     {
       "date": "2026-12-23",
       "hours": 5.54,
@@ -43,14 +38,19 @@ window.WAKATIME_WEEKLY = {
     },
     {
       "date": "2026-12-28",
-      "hours": 0,
-      "text": "0 secs"
+      "hours": 9.89,
+      "text": "9 hrs 53 mins"
+    },
+    {
+      "date": "2026-12-29",
+      "hours": 11.26,
+      "text": "11 hrs 15 mins"
     }
   ],
   "ai": {
-    "title": "渐入佳境",
-    "quote": "保持节奏，每一行代码都是通往赛博朋克的砖瓦。",
-    "tarot": "🌱 The Empress (皇后)",
-    "theme_color": "#80ed99"
+    "title": "火力全开",
+    "quote": "键盘都在喊累，但你的 Commit 还在飞。",
+    "tarot": "⚡ The Magician (魔术师)",
+    "theme_color": "#f5af19"
   }
 };
